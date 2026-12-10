@@ -131,3 +131,21 @@
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 760px) {
+  .contact {
+    padding-top: var(--section-y);
+  }
+  .law {
+    background: var(--bg);
+    box-shadow: var(--elev-1);
+  }
+  .law .badge {
+    background: var(--blue-soft);
+  }
+  .channels a {
+    background: var(--bg);
+    box-shadow: var(--elev-1);
+    border-color: transparent;
+  }
+}

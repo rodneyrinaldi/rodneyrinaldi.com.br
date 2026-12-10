@@ -1,6 +1,7 @@
 /* Dictionary: law term, a wire that lights on hover, the AI term and why they match. */
 .dict {
   margin: 40px 0 0;
+  background: var(--bg);
   overflow: hidden;
   border: 1px solid var(--rule);
   border-radius: var(--r-lg);
@@ -90,6 +91,10 @@
 }
 
 @media (max-width: 760px) {
+  .dict {
+    border-color: transparent;
+    box-shadow: var(--elev-1);
+  }
   .term {
     grid-template-columns: 1fr 44px 1fr;
     padding: 18px;

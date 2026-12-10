@@ -17,7 +17,7 @@ export function Contact() {
   ];
 
   return (
-    <section id="contato" data-nav="contato" className={`section ${styles.contact}`}>
+    <section id="contato" data-nav="contato" className={`section tint-sm ${styles.contact}`}>
       <div className="wrap">
         <Eyebrow reveal>{contact.eyebrow}</Eyebrow>
         <h2 className="h2 rv">

@@ -10,5 +10,9 @@ type Props = {
 
 /** Small label above a title. */
 export function Eyebrow({ children, variant = "law", reveal = false }: Props) {
-  return <p className={`${styles.eyebrow} ${styles[variant]}${reveal ? " rv" : ""}`}>{children}</p>;
+  return (
+    <p data-eyebrow={variant} className={`${styles.eyebrow} ${styles[variant]}${reveal ? " rv" : ""}`}>
+      {children}
+    </p>
+  );
 }

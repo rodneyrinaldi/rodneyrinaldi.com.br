@@ -113,3 +113,22 @@
   font: 500 13px var(--sans);
   color: var(--ink-3);
 }
+
+@media (max-width: 760px) {
+  /* the drawing shrinks to a third: thicker lines keep it visible */
+  .base {
+    stroke-width: 6;
+  }
+  .dev {
+    stroke-dasharray: 16 12;
+  }
+  .main {
+    stroke-width: 9;
+  }
+  .pulse {
+    stroke-width: 6;
+  }
+  .a {
+    color: var(--blue-ink);
+  }
+}

@@ -60,6 +60,15 @@ svg {
   padding: var(--section-y) 0;
 }
 
+/* desktop keeps two folds joined; on phones each fold has its own band (see the media query below) */
+.section.flush-top {
+  padding-top: 0;
+}
+
+.section.short-bottom {
+  padding-bottom: 30px;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -146,6 +155,24 @@ svg {
 @media (max-width: 760px) {
   body {
     padding-bottom: var(--bottom-nav);
+  }
+
+  /* phones: alternate bands of white and tint give the page layers */
+  .section.tint-sm {
+    background: var(--tint);
+  }
+
+  .section.tint-sm [data-eyebrow="law"] {
+    background: var(--bg);
+    box-shadow: var(--elev-1);
+  }
+
+  .section.flush-top {
+    padding-top: var(--section-y);
+  }
+
+  .section.short-bottom {
+    padding-bottom: var(--section-y);
   }
 }
 

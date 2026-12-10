@@ -8,7 +8,7 @@ import styles from "./Crafts.module.css";
 export function Crafts() {
   const { law, dev, sum } = crafts;
   return (
-    <section id="oficios" data-nav="oficios" className="section" style={{ paddingTop: 0 }}>
+    <section id="oficios" data-nav="oficios" className="section flush-top">
       <div className="wrap">
         <Eyebrow reveal>{crafts.eyebrow}</Eyebrow>
         <h2 className="h2 rv">{crafts.title}</h2>

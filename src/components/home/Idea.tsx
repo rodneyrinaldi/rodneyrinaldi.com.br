@@ -4,7 +4,7 @@ import { Flow } from "./Flow";
 
 export function Idea() {
   return (
-    <section id="ideia" data-nav="ideia" className="section" style={{ paddingBottom: 30 }}>
+    <section id="ideia" data-nav="ideia" className="section short-bottom tint-sm">
       <div className="wrap">
         <Eyebrow reveal>{idea.eyebrow}</Eyebrow>
         <h2 className="h2 rv">

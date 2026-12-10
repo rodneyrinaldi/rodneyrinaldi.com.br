@@ -285,6 +285,9 @@
   .hero {
     cursor: default;
   }
+  .law::before {
+    background: linear-gradient(180deg, var(--bg) 20%, var(--blue-soft) 100%);
+  }
   .law {
     align-items: flex-start;
     padding-top: calc(var(--header) + 28px);

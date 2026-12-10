@@ -5,7 +5,7 @@ import styles from "./Dictionary.module.css";
 /** The same thing, another name: terms of the law and of AI side by side. */
 export function Dictionary() {
   return (
-    <section id="dicionario" data-nav="ideia" className="section">
+    <section id="dicionario" data-nav="ideia" className="section tint-sm">
       <div className="wrap">
         <Eyebrow reveal>{dictionary.eyebrow}</Eyebrow>
         <h2 className="h2 rv">

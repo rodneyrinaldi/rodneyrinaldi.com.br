@@ -6,7 +6,7 @@ import styles from "./ForLaw.module.css";
 /** For legal professionals: who it is for and the advantages of having both crafts in one person. */
 export function ForLaw() {
   return (
-    <section id="direito" data-nav="oficios" className="section">
+    <section id="direito" data-nav="oficios" className="section tint-sm">
       <div className="wrap">
         <Eyebrow reveal>{forLaw.eyebrow}</Eyebrow>
         <h2 className="h2 rv">
