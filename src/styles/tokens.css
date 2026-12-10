@@ -11,6 +11,7 @@
   --ink-2: #444746;
   --ink-3: #5f6368;
   --white: #ffffff;
+  --header-bg: #f0f4f9; /* top bar and bottom bar: a tone apart from the white page, as in Google apps */
 
   /* the four colours, each with a container tone and an "on" tone */
   --blue: #1a73e8;
