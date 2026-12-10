@@ -1,0 +1,37 @@
+/* Label above titles, in the voice of each side. */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: var(--pill);
+  font: 600 13px/1 var(--sans);
+  letter-spacing: 0.02em;
+}
+
+.law {
+  color: var(--blue-ink);
+  background: var(--blue-soft);
+}
+
+.dev {
+  font: 500 13px/1 var(--code);
+  color: var(--green-on);
+  background: var(--green-c);
+}
+
+.social {
+  color: var(--yellow-on);
+  background: var(--yellow-c);
+}
+
+.dark {
+  font: 500 13px/1 var(--code);
+  color: var(--ts);
+  background: var(--night-2);
+}
+
+.light {
+  color: var(--blue-ink);
+  background: var(--bg);
+}

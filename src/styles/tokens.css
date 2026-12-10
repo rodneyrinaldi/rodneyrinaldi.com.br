@@ -1,0 +1,102 @@
+/* Every visual value of the site: colours, type, sizes, corners, shadows, motion and layers.
+   Components use only these variables for colour, font, corner, shadow and timing. */
+:root {
+  /* surfaces and text, in the style of Google's apps */
+  --bg: #ffffff;
+  --surface: #f8f9fa;
+  --surface-2: #f1f3f4;
+  --rule: #dadce0;
+  --rule-2: #e8eaed;
+  --ink: #1f1f1f;
+  --ink-2: #444746;
+  --ink-3: #5f6368;
+  --white: #ffffff;
+
+  /* the four colours, each with a container tone and an "on" tone */
+  --blue: #1a73e8;
+  --blue-c: #d3e3fd;
+  --blue-soft: #e8f0fe;
+  --blue-on: #041e49;
+  --blue-ink: #0b57d0; /* blue for small text on light and tinted surfaces (contrast AA) */
+  --blue-text: #2d3a55;
+  --red: #ea4335;
+  --red-c: #fce8e6;
+  --red-on: #8c1d18;
+  --yellow: #fbbc04;
+  --yellow-c: #fef7e0;
+  --yellow-on: #3c2a00;
+  --yellow-ink: #8a6d00;
+  --yellow-text: #4a3f1f;
+  --yellow-muted: #6b5a1f;
+  --yellow-glow: rgba(251, 188, 4, 0.18);
+  --green: #34a853;
+  --green-c: #e6f4ea;
+  --green-on: #0d3b1e;
+  --green-ink: #188038; /* green for text on light surfaces (contrast AA) */
+
+  /* dark surfaces: editor, developer cards */
+  --night: #202124;
+  --night-2: #28292c;
+  --night-3: #3c4043;
+  --night-glass: rgba(40, 41, 44, 0.7);
+  --night-text: #e8eaed;
+  --night-muted: #9aa0a6;
+  --night-gutter: #5f6368;
+  --night-hot: rgba(138, 180, 248, 0.18);
+
+  /* syntax colours */
+  --tk: #8ab4f8;
+  --ts: #81c995;
+  --tf: #fdd663;
+  --tn: #f28b82;
+  --tc: #9aa0a6;
+
+  /* footer */
+  --footer: #0f1b2d;
+  --footer-glow: rgba(138, 180, 248, 0.08);
+  --footer-text: rgba(255, 255, 255, 0.88);
+  --footer-soft: rgba(255, 255, 255, 0.68);
+  --footer-muted: rgba(255, 255, 255, 0.5);
+  --footer-rule: rgba(255, 255, 255, 0.12);
+  --footer-ghost: rgba(255, 255, 255, 0.06);
+  --footer-wire: rgba(255, 255, 255, 0.25);
+  --footer-pulse: rgba(255, 255, 255, 0.75);
+
+  /* type: files served by this domain (next/font/local sets the --font-* variables) */
+  --sans: var(--font-sans), "Google Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --code: var(--font-code), "Cascadia Code", Consolas, monospace;
+  --serif: var(--font-serif), Georgia, serif;
+  --text-serif: var(--font-text-serif), Georgia, serif;
+
+  /* layout */
+  --max: 1120px;
+  --pad: clamp(20px, 4vw, 40px);
+  --header: 72px;
+  --bottom-nav: 76px;
+  --section-y: clamp(88px, 13vh, 136px);
+
+  /* corners */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r: 16px;
+  --r-xl: 20px;
+  --r-lg: 28px;
+  --pill: 999px;
+
+  /* elevation */
+  --elev-1: 0 1px 2px rgba(60, 64, 67, 0.3), 0 1px 3px 1px rgba(60, 64, 67, 0.15);
+  --elev-2: 0 1px 2px rgba(60, 64, 67, 0.3), 0 2px 6px 2px rgba(60, 64, 67, 0.15);
+  --elev-3: 0 4px 8px 3px rgba(60, 64, 67, 0.15), 0 1px 3px rgba(60, 64, 67, 0.3);
+  --elev-editor: 0 0 0 1px var(--night-3), 0 30px 60px -20px rgba(0, 0, 0, 0.6);
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --t-fast: 0.2s;
+  --t-mid: 0.45s;
+  --t-slow: 0.8s;
+
+  /* layers */
+  --z-hero-line: 3;
+  --z-hero-handle: 4;
+  --z-header: 30;
+}

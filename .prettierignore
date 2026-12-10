@@ -1,0 +1,8 @@
+.next
+node_modules
+prototipo
+sources
+playwright-report
+test-results
+package-lock.json
+*.woff2

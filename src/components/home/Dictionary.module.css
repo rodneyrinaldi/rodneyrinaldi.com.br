@@ -1,0 +1,100 @@
+/* Dictionary: law term, a wire that lights on hover, the AI term and why they match. */
+.dict {
+  margin: 40px 0 0;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: var(--r-lg);
+}
+
+.term {
+  display: grid;
+  grid-template-columns: 1fr 110px 1fr 1.3fr;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 26px;
+  border-bottom: 1px solid var(--rule-2);
+  transition: background 0.3s;
+}
+
+.term:last-child {
+  border-bottom: 0;
+}
+
+.term:hover {
+  background: var(--surface);
+}
+
+.term dd {
+  margin: 0;
+}
+
+.law {
+  font: 400 clamp(24px, 2.5vw, 31px) / 1.1 var(--serif);
+}
+
+.dev {
+  font: 500 clamp(15px, 1.6vw, 19px) / 1.2 var(--code);
+  text-transform: lowercase;
+  transition: color 0.3s;
+}
+
+.why {
+  color: var(--ink-2);
+  font-size: 15px;
+}
+
+.wire {
+  position: relative;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--rule-2);
+}
+
+.wire::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s var(--ease);
+}
+
+.wire::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--green);
+  opacity: 0;
+  transition:
+    left 0.6s var(--ease),
+    opacity 0.3s;
+}
+
+.term:hover .wire::before {
+  transform: scaleX(1);
+}
+
+.term:hover .wire::after {
+  left: calc(100% - 10px);
+  opacity: 1;
+}
+
+.term:hover .dev {
+  color: var(--green-ink);
+}
+
+@media (max-width: 760px) {
+  .term {
+    grid-template-columns: 1fr 44px 1fr;
+    padding: 18px;
+  }
+  .why {
+    grid-column: 1 / -1;
+  }
+}

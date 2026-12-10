@@ -1,0 +1,156 @@
+/* Two crafts: a light card in the lawyer's voice, a dark card in the developer's, and the sum below. */
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 400px;
+  padding: clamp(26px, 3vw, 36px);
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  text-decoration: none;
+  transition:
+    transform 0.5s var(--ease),
+    box-shadow 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--elev-3);
+}
+
+.card:hover [data-arrow],
+.sum:hover [data-arrow] {
+  transform: rotate(-45deg);
+}
+
+.law {
+  background: var(--blue-soft);
+}
+
+.dev {
+  background: var(--night);
+  color: var(--night-text);
+}
+
+.card h3 {
+  margin: 20px 0 14px;
+}
+
+.law h3 {
+  font: 400 clamp(42px, 4.4vw, 56px) / 1 var(--serif);
+  color: var(--blue-on);
+}
+
+.dev h3 {
+  font: 500 clamp(30px, 3.2vw, 42px) / 1 var(--code);
+  letter-spacing: -0.04em;
+}
+
+.law .text {
+  max-width: 38ch;
+  font: 400 18px/1.6 var(--text-serif);
+  color: var(--blue-text);
+}
+
+.dev .text {
+  max-width: 40ch;
+  font: 400 15px/1.7 var(--code);
+  color: var(--night-muted);
+}
+
+.card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.law li {
+  padding: 7px 12px;
+  border-radius: var(--pill);
+  background: var(--bg);
+  color: var(--blue-on);
+  font: 500 13.5px var(--sans);
+}
+
+.dev li {
+  padding: 7px 12px;
+  border-radius: var(--pill);
+  background: var(--night-2);
+  color: var(--night-text);
+  font: 400 13px var(--code);
+}
+
+.go {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 32px;
+  font: 600 15px var(--sans);
+}
+
+.dev .go {
+  font: 500 14px var(--code);
+}
+
+.sum {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+  padding: 22px 28px;
+  border-radius: var(--r-lg);
+  background: var(--yellow-c);
+  text-decoration: none;
+  transition: box-shadow 0.3s;
+}
+
+.sum:hover {
+  box-shadow: var(--elev-2);
+}
+
+.eq {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font: 600 17px var(--sans);
+}
+
+.eq em {
+  font: italic 400 22px var(--serif);
+  color: var(--blue-ink);
+}
+
+.eq code {
+  font: 500 16px var(--code);
+  color: var(--green-ink);
+}
+
+.eq b {
+  font: 500 20px var(--code);
+  color: var(--yellow-ink);
+}
+
+.eq small {
+  font: 500 14px var(--sans);
+  color: var(--yellow-muted);
+}
+
+@media (max-width: 860px) {
+  .two {
+    grid-template-columns: 1fr;
+  }
+}

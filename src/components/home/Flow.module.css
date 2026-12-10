@@ -1,0 +1,115 @@
+/* The idea drawn: two lines that meet and arrive at the case. */
+.flow {
+  position: relative;
+  margin-top: 40px;
+  padding: 46px 0;
+}
+
+.flow > svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.base {
+  fill: none;
+  stroke-width: 2.5;
+}
+
+.law {
+  stroke: var(--blue);
+}
+
+.dev {
+  stroke: var(--green);
+  stroke-dasharray: 7 7;
+}
+
+.main {
+  stroke: url(#flow-main);
+  stroke-width: 4;
+}
+
+.pulse {
+  fill: none;
+  stroke: var(--white);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 0.8 30;
+  opacity: 0;
+  animation: travel 6s linear infinite;
+  transition: opacity 1s;
+}
+
+.late {
+  animation-delay: -3s;
+}
+
+.done .pulse {
+  opacity: 0.9;
+}
+
+@keyframes travel {
+  from {
+    stroke-dashoffset: 30.8;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.node {
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(0);
+  transition: transform var(--t-slow) var(--ease);
+}
+
+.done .node,
+:global(.no-js) .node {
+  transform: scale(1);
+}
+
+.label {
+  position: absolute;
+  white-space: nowrap;
+}
+
+.a {
+  left: 0;
+  top: 0;
+  font: italic 400 clamp(22px, 2.6vw, 32px) / 1 var(--serif);
+  color: var(--blue);
+}
+
+.b {
+  left: 0;
+  bottom: 6px;
+  font: 500 clamp(14px, 1.6vw, 18px) / 1 var(--code);
+  color: var(--green-ink);
+}
+
+.c {
+  right: 0;
+  top: calc(50% + 22px);
+  text-align: right;
+}
+
+.c a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: var(--pill);
+  background: var(--yellow-c);
+  color: var(--yellow-on);
+  text-decoration: none;
+  font: 700 clamp(14px, 1.7vw, 19px) / 1 var(--sans);
+}
+
+.c small {
+  display: block;
+  margin-top: 8px;
+  font: 500 13px var(--sans);
+  color: var(--ink-3);
+}

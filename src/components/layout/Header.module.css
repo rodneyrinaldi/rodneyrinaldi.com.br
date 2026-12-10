@@ -1,0 +1,142 @@
+/* Fixed header with the logo and the menu. On phones the menu becomes a bottom bar. */
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: var(--z-header);
+  height: var(--header);
+  background: var(--bg);
+  box-shadow: 0 1px 0 var(--rule-2);
+  transition: box-shadow 0.3s;
+}
+
+.scrolled {
+  box-shadow: var(--elev-2);
+}
+
+.bar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nav {
+  position: relative;
+  display: flex;
+  gap: 2px;
+}
+
+.indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 0;
+  border-radius: var(--pill);
+  background: var(--blue-c);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform var(--t-mid) var(--ease),
+    width var(--t-mid) var(--ease),
+    opacity 0.3s;
+}
+
+.nav a {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: var(--pill);
+  font: 500 14.5px/1 var(--sans);
+  text-decoration: none;
+  color: var(--ink-2);
+  transition:
+    background var(--t-fast),
+    color var(--t-fast);
+}
+
+.nav a:hover {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+
+.nav a.on {
+  color: var(--blue-on);
+}
+
+.nav a.on:hover {
+  background: transparent;
+}
+
+.short {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .nav a span {
+    display: none;
+  }
+  .nav a {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 760px) {
+  .bar {
+    justify-content: center;
+  }
+
+  .nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: var(--z-header);
+    justify-content: space-around;
+    padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
+    background: var(--surface);
+    box-shadow: 0 -1px 0 var(--rule-2);
+  }
+
+  .nav a {
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    padding: 0;
+    font-size: 11.5px;
+    font-weight: 600;
+    background: none !important;
+  }
+
+  .nav a span {
+    display: block;
+  }
+
+  .nav a .long {
+    display: none;
+  }
+
+  .nav a .short {
+    display: block;
+  }
+
+  .nav a .icon {
+    width: 56px;
+    height: 30px;
+    padding: 5px 18px;
+    border-radius: var(--pill);
+    transition: background var(--t-fast);
+  }
+
+  .nav a.on .icon {
+    background: var(--blue-c);
+  }
+
+  .indicator {
+    display: none;
+  }
+}

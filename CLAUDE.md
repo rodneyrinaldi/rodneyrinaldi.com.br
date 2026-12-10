@@ -1,0 +1,37 @@
+# rodneyrinaldi.com.br
+
+Site pessoal de Rodney Rinaldi, advogado (OAB/SP 417.198) e desenvolvedor. Uma página que mostra direito e
+tecnologia lado a lado e apresenta o Responsável Social como a junção dos dois.
+
+**Critério de tudo:** quem saiu daqui sente que conheceu uma pessoa que une direito e tecnologia, e não que
+leu um currículo?
+
+## Fontes de verdade (nesta ordem)
+
+`docs/requisitos.md` → `docs/decisoes.md` → `prototipo/index.html` (v4, referência visual) → código.
+Decisão registrada não se reabre sem o autor pedir. Mudança de comportamento atualiza `docs/requisitos.md`.
+
+## Regras que não se negociam
+
+- **Voz:** primeira pessoa, linguagem simples. Sem emojis. Sem o caractere travessão (use vírgula, ponto ou
+  dois-pontos). O advogado fala formal; o dev fala em minúsculas.
+- **Conteúdo:** o direito aparece sem áreas de atuação; referência legal, quando precisa, é a Constituição.
+  A tecnologia é IA, agentes, RAG, MCP, evals. Textos do autor entram sem mudar palavras.
+- **Ética da OAB:** nome e OAB sempre visíveis; sem preço, promessa de resultado, depoimento, captação ou a
+  palavra "especialista". Serviços jurídicos só apontam para rodneyrinaldi.adv.br.
+- **Privacidade:** sem rastreadores, cookies ou recursos de terceiros; fontes e ícones do próprio domínio;
+  CSP restrita (`next.config.ts`). As demonstrações rodam só no navegador.
+- **Sem blog e sem CMS:** o conteúdo mora no repositório.
+- **Movimento:** o texto nunca depende de animação; sem JavaScript tudo aparece; `prefers-reduced-motion`
+  desliga o movimento.
+
+## Código
+
+- Next.js App Router + TypeScript estrito. CSS Modules ao lado de cada componente e um único arquivo de
+  tokens (`src/styles/tokens.css`): cor, fonte, canto, sombra e tempo só por token. Sem Tailwind.
+- Código, identificadores e commits em inglês; textos do visitante em português (`src/lib/content/`).
+- Lógica pura em `src/lib/` com teste em `tests/unit/`; comportamento da página em `tests/e2e/`.
+- Antes de entregar: `npm run check`. Mudança visual relevante passa por capturas no computador e no
+  celular antes de seguir.
+- Commit e push só quando o autor pedir. Commits pequenos, por assunto.
+- No Windows, `next start` pode deixar o processo vivo na porta: pare pelo PID.

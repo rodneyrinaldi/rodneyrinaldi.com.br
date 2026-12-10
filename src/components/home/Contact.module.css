@@ -1,0 +1,133 @@
+/* Contact: a door for the law and one for software, then other channels. */
+.contact {
+  padding-top: 40px;
+}
+
+.doors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 36px;
+}
+
+.door {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 30px;
+  border-radius: var(--r-lg);
+  text-decoration: none;
+  transition:
+    transform 0.5s var(--ease),
+    box-shadow 0.4s;
+}
+
+.door:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--elev-3);
+}
+
+.door:hover [data-arrow] {
+  transform: rotate(-45deg);
+}
+
+.law {
+  background: var(--blue-soft);
+}
+
+.dev {
+  background: var(--night);
+  color: var(--night-text);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+}
+
+.badge svg {
+  width: 22px;
+  height: 22px;
+}
+
+.law .badge {
+  background: var(--bg);
+  color: var(--blue);
+}
+
+.dev .badge {
+  background: var(--night-2);
+  color: var(--ts);
+}
+
+.law strong {
+  font: 400 clamp(30px, 3vw, 40px) / 1.1 var(--serif);
+  color: var(--blue-on);
+}
+
+.dev strong {
+  font: 500 clamp(22px, 2.2vw, 28px) / 1.2 var(--code);
+  letter-spacing: -0.03em;
+}
+
+.law .text {
+  font: 400 17px/1.6 var(--text-serif);
+  color: var(--blue-text);
+}
+
+.dev .text {
+  font: 400 14px/1.7 var(--code);
+  color: var(--night-muted);
+}
+
+.domain {
+  font: 600 14px var(--sans);
+  color: var(--blue-ink);
+}
+
+.dev .domain {
+  font: 500 13px var(--code);
+  color: var(--ts);
+}
+
+.channels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 26px;
+  font-size: 14px;
+  color: var(--ink-3);
+}
+
+.channels a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid var(--rule);
+  border-radius: var(--pill);
+  color: var(--ink);
+  text-decoration: none;
+  font: 500 14px var(--sans);
+  transition: background var(--t-fast);
+}
+
+.channels a:hover {
+  background: var(--surface-2);
+}
+
+@media (max-width: 860px) {
+  .doors {
+    grid-template-columns: 1fr;
+  }
+}

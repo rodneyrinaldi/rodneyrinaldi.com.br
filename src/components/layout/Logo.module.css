@@ -1,0 +1,114 @@
+/* Logo in flow: name, a fork into adv and dev, a join into .br, with coloured pulses on the wires. */
+.logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.name {
+  font: 700 19px/1 var(--sans);
+  letter-spacing: -0.025em;
+}
+
+.name b {
+  color: var(--blue);
+  font-weight: 800;
+}
+
+.wire {
+  width: 20px;
+  height: 34px;
+  overflow: visible;
+  margin: 0 1px;
+}
+
+.wire path {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 1.4;
+}
+
+.wire .pulse {
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-dasharray: 4 60;
+  stroke-dashoffset: 64;
+  animation: flow 4.8s linear infinite;
+}
+
+.wire .pAdv {
+  stroke: var(--red);
+}
+.wire .pDev {
+  stroke: var(--green);
+  animation-delay: -2.4s;
+}
+.join .pAdv {
+  stroke: var(--yellow);
+  animation-delay: -1.2s;
+}
+.join .pDev {
+  stroke: var(--blue);
+  animation-delay: -3.6s;
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.tld {
+  display: grid;
+  gap: 3px;
+  padding: 0 2px;
+}
+
+.adv {
+  font: italic 400 18px/14px var(--serif);
+}
+
+.dev {
+  font: 500 13px/14px var(--code);
+}
+
+.br {
+  font: 700 19px/1 var(--sans);
+  letter-spacing: -0.025em;
+  color: var(--blue);
+}
+
+/* larger, light version in the footer */
+.footer {
+  color: var(--white);
+}
+.footer .name,
+.footer .br {
+  font-size: 27px;
+}
+.footer .name b {
+  color: var(--white);
+}
+.footer .br {
+  color: var(--tk);
+}
+.footer .adv {
+  font-size: 25px;
+  line-height: 20px;
+}
+.footer .dev {
+  font-size: 18px;
+  line-height: 20px;
+}
+.footer .wire {
+  width: 26px;
+  height: 48px;
+}
+.footer .wire path {
+  stroke: var(--footer-wire);
+}
+.footer .wire .pulse {
+  stroke: var(--footer-pulse);
+}

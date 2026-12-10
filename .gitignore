@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# tests
+playwright-report/
+test-results/
+blob-report/
+
+# env: real values never enter the repo (copy kept in D:\Sincronizado\tecnologia\envs\rodneyrinaldi.com.br\)
+.env
+.env*.local
+
+# os and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# vercel
+.vercel

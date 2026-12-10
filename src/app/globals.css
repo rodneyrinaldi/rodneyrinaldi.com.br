@@ -1,0 +1,166 @@
+/* Base of the page: reset, body type, shared layout and the few shared primitives
+   (section title, lead, reveal on scroll, syntax colours). Component styles live in CSS Modules. */
+@import "../styles/tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header) + 12px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 17px/1.6 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+svg {
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--blue-c);
+  color: var(--blue-on);
+}
+
+.wrap {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+
+.section {
+  padding: var(--section-y) 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: var(--pill);
+  background: var(--ink);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* section titles: sans for the idea, serif italic for the law, code for the developer */
+.h2 {
+  font: 700 clamp(36px, 5.2vw, 60px) / 1.05 var(--sans);
+  letter-spacing: -0.035em;
+  margin: 22px 0 18px;
+  max-width: 20ch;
+}
+
+.h2 .law {
+  font: italic 400 1.12em var(--serif);
+  letter-spacing: -0.01em;
+  color: var(--blue);
+}
+
+.h2 .dev {
+  font: 500 0.88em var(--code);
+  letter-spacing: -0.04em;
+  color: var(--green-ink);
+}
+
+.lead {
+  font-size: clamp(18px, 1.6vw, 20px);
+  color: var(--ink-2);
+  max-width: 58ch;
+}
+
+/* syntax colours used by every code block */
+.tok-k {
+  color: var(--tk);
+}
+.tok-s {
+  color: var(--ts);
+}
+.tok-f {
+  color: var(--tf);
+}
+.tok-n {
+  color: var(--tn);
+}
+.tok-c {
+  color: var(--tc);
+}
+
+/* reveal on scroll: only with JavaScript, never hides text otherwise */
+.js .rv {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity var(--t-slow) var(--ease),
+    transform var(--t-slow) var(--ease);
+}
+
+.js .rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 760px) {
+  body {
+    padding-bottom: var(--bottom-nav);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  .js .rv {
+    opacity: 1;
+    transform: none;
+  }
+}
