@@ -35,7 +35,7 @@ export const domains = {
 export const bare = (url: string) => url.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
 /** Each fold of the home page belongs to one menu item. */
-export type NavKey = "inicio" | "ideia" | "oficios" | "projetos" | "case" | "contato";
+export type NavKey = "inicio" | "ideia" | "oficios" | "projetos" | "case" | "perfil" | "contato";
 
 export type NavItem = { key: NavKey; href: string; label: string; short?: string; icon: IconName };
 
@@ -45,6 +45,7 @@ export const nav: NavItem[] = [
   { key: "oficios", href: "/#oficios", label: "Ofícios", icon: "briefcase" },
   { key: "projetos", href: "/#projetos", label: "Projetos", icon: "layers" },
   { key: "case", href: "/#case", label: "O case", short: "Case", icon: "heart" },
+  { key: "perfil", href: "/#quem-sou", label: "Quem sou", short: "Perfil", icon: "user" },
   { key: "contato", href: "/#contato", label: "Contato", icon: "chat" },
 ];
 

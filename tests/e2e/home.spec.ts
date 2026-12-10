@@ -9,7 +9,17 @@ test.describe("home", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { level: 1 })).toContainText("A lei explicada");
     await expect(page.locator("#topo")).toContainText("OAB/SP 417.198");
-    for (const id of ["ideia", "regras", "dicionario", "oficios", "direito", "projetos", "case", "contato"]) {
+    for (const id of [
+      "ideia",
+      "regras",
+      "dicionario",
+      "oficios",
+      "direito",
+      "projetos",
+      "case",
+      "quem-sou",
+      "contato",
+    ]) {
       await expect(page.locator(`#${id}`)).toBeAttached();
     }
     expect(errors).toEqual([]);

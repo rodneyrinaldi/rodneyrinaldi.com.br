@@ -432,9 +432,145 @@ export const caseStudy = {
   ] satisfies { icon: IconName; tone: Tone; title: string; text: string }[],
 };
 
-/* ---------- 8. Contato ---------- */
+/* ---------- 8. Quem sou ---------- */
+// The law sentences are the author's own, from rodneyrinaldi.adv.br/quem-sou. The developer line is a draft.
+// Education and experience come from the author's résumé, reorganised (09/12/2026), newest first.
+export type Track = "direito" | "tecnologia";
+
+export const profile = {
+  eyebrow: "08 · Quem sou",
+  name: "Rodney Rinaldi",
+  roles: { law: "Advogado", dev: "desenvolvedor" },
+  photoAlt: "Rodney Rinaldi",
+  law: [
+    "Sou advogado e desenvolvedor.",
+    "Acredito que ninguém deveria sair de uma conversa com um advogado sabendo menos do que entrou. Por isso explico antes de decidir e transformo problemas grandes em passos simples.",
+  ],
+  dev: "no código, faço o mesmo: ia que mostra a fonte, agentes com limites e sistemas que qualquer pessoa consegue usar.",
+  since: [
+    { year: "1988", label: "na tecnologia", track: "tecnologia" },
+    { year: "2019", label: "na advocacia", track: "direito" },
+  ] satisfies { year: string; label: string; track: Track }[],
+  experienceTitle: "Trajetória",
+  experience: [
+    {
+      role: "Advogado",
+      org: "Rodney Rinaldi Advocacia",
+      period: "2019 até hoje",
+      track: "direito",
+      points: ["Escritório próprio em São Paulo, OAB/SP 417.198."],
+    },
+    {
+      role: "Gerente de Projetos e Arquiteto de Soluções",
+      org: "Direta Consultoria",
+      period: "2017 até hoje",
+      track: "tecnologia",
+      points: [
+        "Gerência de projetos, desenvolvimento de produtos, gestão de clientes e inteligência de mercado.",
+        "Projetos em empresas multinacionais, nos segmentos de serviços e indústria farmacêutica.",
+      ],
+    },
+    {
+      role: "Coordenador de Informações de Atendimento ao Cliente",
+      org: "Bayer HealthCare",
+      period: "2011 a 2017",
+      track: "tecnologia",
+      points: [
+        "Representante local do projeto Salesforce: documentação técnica, suporte, treinamento e interface com a equipe global na Alemanha.",
+        "Data warehouse e business intelligence do contact center.",
+      ],
+    },
+    {
+      role: "Gerente de Pré-vendas",
+      org: "Allen Informática",
+      period: "2010",
+      track: "tecnologia",
+      points: [],
+    },
+    {
+      role: "Gerente de Projetos e Arquiteto de Soluções",
+      org: "Direta Consultoria",
+      period: "2003 a 2011",
+      track: "tecnologia",
+      points: [
+        "Projetos em grandes multinacionais dos segmentos bancário, de serviços, bens duráveis, alimentício e farmacêutico.",
+        "Atendimento, farmacovigilância e reembolso integrados ao JD Edwards no recall do Arcoxia.",
+      ],
+    },
+    {
+      role: "Gerente de Projetos",
+      org: "Plusoft Informática",
+      period: "1993 a 2003",
+      track: "tecnologia",
+      points: [
+        "42 projetos em 35 grandes empresas multinacionais.",
+        "Sistema de atendimento e farmacovigilância implantado em uma semana no recall da pílula de farinha.",
+        "Produto para a indústria farmacêutica que levou o nicho de 1 para 12 grandes contas.",
+      ],
+    },
+    {
+      role: "Analista Desenvolvedor Sênior",
+      org: "Fundação Faculdade de Medicina da USP",
+      period: "1988 a 1993",
+      track: "tecnologia",
+      points: [
+        "Sistema do pronto-socorro do Hospital das Clínicas, com 3.000 pacientes por dia.",
+        "Catalogação da produção científica dos docentes da FMUSP (CEDEM).",
+        "Apuração do processo seletivo da residência médica reduzida de duas semanas para duas horas.",
+        "Gestão de eventos do Centro de Convenções Rebouças.",
+      ],
+    },
+  ] satisfies { role: string; org: string; period: string; track: Track; points: string[] }[],
+  educationTitle: "Formação",
+  education: [
+    {
+      course: "Pós-graduação em Gestão de Projetos e Portfólios",
+      school: "Universidade Anhembi Morumbi",
+      years: "2017 a 2018",
+      track: "tecnologia",
+    },
+    {
+      course: "Pós-graduação em Direito Processual Civil",
+      school: "Escola Paulista de Direito",
+      years: "2016 a 2017",
+      track: "direito",
+    },
+    {
+      course: "Pós-graduação em Direito da Comunicação Digital, do Consumidor e Civil",
+      school: "Centro Universitário FMU",
+      years: "2015 a 2016",
+      track: "direito",
+      thesis:
+        "As relações educacionais na sociedade da informação e a proteção conferida pela política nacional de proteção ao consumidor.",
+    },
+    {
+      course: "MBA em Gestão Estratégica de Negócios",
+      school: "Anhanguera Educacional",
+      years: "2013 a 2014",
+      track: "tecnologia",
+      thesis: "Gerenciamento ágil de projetos com foco na indústria farmacêutica.",
+    },
+    {
+      course: "Bacharelado em Direito",
+      school: "Anhanguera Educacional",
+      years: "2007 a 2011",
+      track: "direito",
+      thesis:
+        'Licitações públicas e a figura do "carona": o ente público que aproveita a licitação feita por outro.',
+    },
+    {
+      course: "Bacharelado em Engenharia Mecânica",
+      school: "Universidade Santa Cecília",
+      years: "1988 a 1992",
+      track: "tecnologia",
+    },
+  ] satisfies { course: string; school: string; years: string; track: Track; thesis?: string }[],
+  thesisLabel: "Trabalho de conclusão",
+};
+
+/* ---------- 9. Contato ---------- */
 export const contact = {
-  eyebrow: "08 · Contato",
+  eyebrow: "09 · Contato",
   title: ["Vamos conversar?", "Escolha a porta."],
   lead: "Cada assunto tem o seu endereço. Assim a conversa já começa no lugar certo, com o tom certo.",
   law: {

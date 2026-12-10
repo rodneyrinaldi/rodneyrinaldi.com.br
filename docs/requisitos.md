@@ -30,15 +30,18 @@ que procuram tecnologia feita por quem conhece o direito.
    jogue.responsavel.social.br, rodneyrinaldi.adv.br e rodneyrinaldi.dev.br.
 8. **O case:** "Seus direitos em quadrinhos" (Responsável Social): desafio, solução, resultado, os dois sites
    e por que é a junção.
-9. **Contato:** uma porta para cada assunto (.adv e .dev) e canais (palestras, GitHub; LinkedIn e e-mail
-   quando informados).
+9. **Quem sou:** foto, nome, OAB, as duas funções e a apresentação do autor; marcos "desde 1988 na
+   tecnologia" e "desde 2019 na advocacia"; trajetória profissional e formação em linhas do tempo, cada item
+   marcado como direito ou tecnologia. Sem link para o .adv.br e sem áreas de atuação.
+10. **Contato:** uma porta para cada assunto (.adv e .dev) e canais (palestras, GitHub; LinkedIn e e-mail
+    quando informados).
 
 Outras páginas: `/privacidade` (política em linguagem simples) e a página 404.
 
 ## Navegação
 
 Cabeçalho fixo com o logo em fluxo (rodneyrinaldi. → adv/dev → .br) e o menu: Início, A ideia, Ofícios,
-Projetos, O case, Contato. O item da dobra na tela fica destacado (A ideia vale para ideia, regras e
+Projetos, O case, Quem sou, Contato. O item da dobra na tela fica destacado (A ideia vale para ideia, regras e
 dicionário; Ofícios para os dois ofícios e "Para o direito"). No fim da página vale Contato. No celular o menu
 vira uma barra inferior.
 

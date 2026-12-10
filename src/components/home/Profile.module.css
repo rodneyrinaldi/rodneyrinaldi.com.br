@@ -1,0 +1,266 @@
+/* Who I am: profile card and milestones, then two timelines (path and education) coloured by track. */
+.top {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: clamp(26px, 3vw, 40px);
+  border-radius: var(--r-lg);
+  background: var(--blue-soft);
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 8px;
+}
+
+.photo {
+  flex: none;
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow:
+    0 0 0 4px var(--bg),
+    var(--elev-2);
+}
+
+.name {
+  font: 400 clamp(38px, 4.2vw, 54px) / 1 var(--serif);
+  letter-spacing: -0.02em;
+  color: var(--blue-on);
+}
+
+.roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.roles span {
+  padding: 7px 12px;
+  border-radius: var(--pill);
+  font-size: 13.5px;
+}
+
+.lawRole {
+  background: var(--bg);
+  color: var(--blue-on);
+  font-weight: 600;
+}
+
+.devRole {
+  background: var(--night);
+  color: var(--ts);
+  font-family: var(--code);
+}
+
+.text {
+  font: 400 18px/1.65 var(--text-serif);
+  color: var(--blue-text);
+}
+
+.devText {
+  padding: 14px 16px;
+  border-radius: var(--r);
+  background: var(--night);
+  color: var(--night-text);
+  font: 400 14.5px/1.7 var(--code);
+}
+
+/* milestones: since when in each craft */
+.since {
+  display: grid;
+  gap: 16px;
+}
+
+.sinceItem {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 26px 28px;
+  border-radius: var(--r-lg);
+  font: 500 15px var(--sans);
+}
+
+.sinceItem b {
+  margin: 4px 0;
+  font: 700 clamp(56px, 6vw, 80px) / 0.95 var(--sans);
+  letter-spacing: -0.05em;
+}
+
+.sinceItem.direito {
+  background: var(--blue-soft);
+  color: var(--blue-on);
+}
+
+.sinceItem.tecnologia {
+  background: var(--night);
+  color: var(--night-muted);
+  font-family: var(--code);
+}
+
+.sinceItem.tecnologia b {
+  color: var(--ts);
+  font-family: var(--sans);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.block {
+  padding: clamp(26px, 3vw, 40px);
+  border-radius: var(--r-lg);
+  background: var(--surface);
+}
+
+.block h3 {
+  margin-bottom: 22px;
+  font: 700 19px/1.25 var(--sans);
+  letter-spacing: -0.02em;
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 24px;
+  margin: 0;
+  padding: 0 0 0 26px;
+  list-style: none;
+}
+
+/* the line of the timeline */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--rule);
+}
+
+.timeline > li {
+  position: relative;
+  display: grid;
+  gap: 2px;
+}
+
+.timeline > li::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bg);
+  box-shadow: inset 0 0 0 3px var(--green);
+}
+
+.timeline > li.direito::before {
+  box-shadow: inset 0 0 0 3px var(--blue);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2px;
+}
+
+.period {
+  font: 500 12.5px var(--code);
+  color: var(--ink-3);
+}
+
+.tag {
+  padding: 2px 8px;
+  border-radius: var(--pill);
+  font: 600 11.5px var(--sans);
+}
+
+.direito .tag {
+  background: var(--blue-c);
+  color: var(--blue-on);
+}
+
+.tecnologia .tag {
+  background: var(--green-c);
+  color: var(--green-on);
+  font-family: var(--code);
+  font-weight: 500;
+}
+
+.timeline strong {
+  font: 700 16px/1.35 var(--sans);
+}
+
+.org {
+  font-size: 15px;
+  color: var(--ink-2);
+}
+
+.points {
+  display: grid;
+  gap: 4px;
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+
+.thesis {
+  margin-top: 6px;
+  font-size: 14.5px;
+  color: var(--ink-2);
+}
+
+.thesis em {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .top,
+  .columns {
+    grid-template-columns: 1fr;
+  }
+  .since {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+  .photo {
+    width: 112px;
+    height: 112px;
+  }
+  .sinceItem {
+    padding: 20px;
+  }
+  .block {
+    background: var(--bg);
+    box-shadow: var(--elev-1);
+  }
+}

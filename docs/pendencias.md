@@ -10,3 +10,5 @@ Ajustes a fazer no código, riscados conforme forem resolvidos.
 - [ ] Imagem de compartilhamento (1200 × 630, JPEG abaixo de 300 KB).
 - [ ] Repositório no GitHub, projeto na Vercel e DNS.
 - [ ] Skills do projeto (registrar-decisao, checar-pagina, revisar-texto), como no herdei.
+- [ ] Revisar a frase do lado dev em "Quem sou" (rascunho) e, se quiser, uma foto maior que 256 px.
+- [ ] Confirmar o nome da engenharia (o currículo diz Mecânica no título e Mecatrônica na descrição).
