@@ -22,6 +22,9 @@ Decisão registrada não se reabre sem o autor pedir. Mudança de comportamento 
 - **Privacidade:** sem rastreadores, cookies ou recursos de terceiros; fontes e ícones do próprio domínio;
   CSP restrita (`next.config.ts`). As demonstrações rodam só no navegador.
 - **Sem blog e sem CMS:** o conteúdo mora no repositório.
+- **Novidades:** landing pages soltas em `src/app/(novidades)/`, sem link a partir da página inicial
+  (`docs/novidades.md`). Não são produtos. Criar ou alterar uma atualiza a seção "Landing pages" do README
+  (endereço, assunto, criada em, alterada em).
 - **Movimento:** o texto nunca depende de animação; sem JavaScript tudo aparece; `prefers-reduced-motion`
   desliga o movimento.
 

@@ -1,6 +1,6 @@
 # Requisitos
 
-Atualizado em 09/12/2026. Toda mudança de comportamento do site atualiza este arquivo.
+Atualizado em 11/12/2026. Toda mudança de comportamento do site atualiza este arquivo.
 
 ## O que é
 
@@ -37,6 +37,26 @@ que procuram tecnologia feita por quem conhece o direito.
     quando informados).
 
 Outras páginas: `/privacidade` (política em linguagem simples) e a página 404.
+
+## Novidades (landing pages)
+
+Páginas soltas, cada uma no seu endereço (rodneyrinaldi.com.br/<endereço>), para qualquer atividade do autor que
+ele julgue importante. Não são produtos e não formam uma seção do site: a página inicial e o menu nunca apontam
+para elas. Cada uma tem uma moldura própria, sem menu: uma barra só com o logo, na mesma cor da página, com as
+ações da página (como imprimir) à direita na mesma linha, e um rodapé curto com nome, OAB e a política de
+privacidade. Enquanto está em rascunho, fica fora do sitemap e marcada para os buscadores não
+indexarem; só vai para o sitemap depois de publicada, e não pode ser publicada com campos a preencher. Como
+criar uma: `docs/novidades.md`.
+
+- **Currículo, em três versões e com uma base só (D-024):** cada item diz a que versão serve; o que serve aos
+  dois lados (como a gestão de projetos) aparece nas duas.
+  - `/curriculo`: consolidado, com tudo.
+  - `/curriculo-advogado`: o direito (advocacia, paralegal, formação jurídica, mediação) e a gestão.
+  - `/curriculo-tecnologia`: desenvolvimento, arquitetura, nuvem, dados, a gestão e as empresas atendidas.
+
+  Cada versão tem foto, nome, OAB e cidade; resumo; experiência; projetos relevantes; formação; cursos e
+  certificações; competências; idiomas; endereços e a frase de Voltaire. Nunca endereço residencial, telefone
+  ou e-mail pessoal (teste). Botão para imprimir ou salvar em PDF; na impressão saem a barra e o rodapé.
 
 ## Navegação
 

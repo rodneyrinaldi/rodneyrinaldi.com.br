@@ -24,3 +24,6 @@ Thumbs.db
 
 # vercel
 .vercel
+
+# the author's résumés in PDF: real address, phone and e-mail, never in the repository
+sources/*.pdf

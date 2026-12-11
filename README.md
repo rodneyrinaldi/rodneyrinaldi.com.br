@@ -21,25 +21,40 @@ Requer Node 20.9 ou mais novo (testado no 24) e o Google Chrome instalado (para 
 Outros comandos: `npm run lint`, `npm run typecheck`, `npm test` (unitários), `npm run test:e2e`
 (Playwright no Chrome, computador e celular, com axe para acessibilidade), `npm run format`.
 
+## Landing pages
+
+Páginas soltas do site, sem link a partir da página inicial (`docs/novidades.md`). Toda landing page nova ou
+alterada atualiza esta tabela; o teste `tests/unit/landings.test.ts` confere.
+
+| Endereço                                          | Do que se trata                                                                          | Criada em  | Alterada em | Situação |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------------- | ---------- | ----------- | -------- |
+| https://rodneyrinaldi.com.br/curriculo            | Currículo consolidado: tudo do direito e da tecnologia                                   | 11/12/2026 | 11/12/2026  | rascunho |
+| https://rodneyrinaldi.com.br/curriculo-advogado   | Currículo de advogado: o direito e o que serve a ele, como a gestão de projetos          | 11/12/2026 | 11/12/2026  | rascunho |
+| https://rodneyrinaldi.com.br/curriculo-tecnologia | Currículo de tecnologia: desenvolvimento, arquitetura, nuvem, dados e gestão de projetos | 11/12/2026 | 11/12/2026  | rascunho |
+
 ## Estrutura
 
 ```text
 src/
-  app/            layout, página inicial, /privacidade, 404, sitemap, robots, ícone
+  app/            layout raiz, 404, sitemap, robots, ícone
+    (site)/       página inicial e /privacidade, com menu e rodapé
+    (novidades)/  landing pages soltas, uma pasta por endereço (docs/novidades.md)
   components/
     layout/       cabeçalho (menu que acompanha a leitura), logo, rodapé, revelação ao rolar
     home/         uma pasta por dobra: Hero, Idea, Practice, Dictionary, Crafts, ForLaw, Projects, Case, Contact
+    landing/      moldura das landing pages e botão de imprimir
     ui/           ícones, rótulos, selos e botões compartilhados
   lib/
     site.ts       autor, endereços e menu (fonte única)
-    content/      textos da página inicial
+    landings.ts   registro das landing pages (endereço, rascunho ou publicada)
+    content/      textos da página inicial e de cada landing page
     rules/        regras das demonstrações (anonimização, voto), com testes
     ui/           lógica de movimento e do menu, com testes
   styles/tokens.css   todos os valores visuais
   fonts/          fontes servidas pelo próprio domínio (licença OFL)
 tests/unit/       node:test (regras, menu, voz e ética dos textos)
 tests/e2e/        Playwright (página, menu, abas, cortina, sem JavaScript, acessibilidade, cabeçalhos)
-docs/             requisitos, decisões, integrações, pendências, brainstorm
+docs/             requisitos, decisões, novidades, integrações, pendências, brainstorm
 prototipo/        protótipo v4 aprovado (referência visual, não muda mais)
 ```
 

@@ -12,3 +12,8 @@ Ajustes a fazer no código, riscados conforme forem resolvidos.
 - [ ] Skills do projeto (registrar-decisao, checar-pagina, revisar-texto), como no herdei.
 - [ ] Revisar a frase do lado dev em "Quem sou" (rascunho) e, se quiser, uma foto maior que 256 px.
 - [ ] Confirmar o nome da engenharia (o currículo diz Mecânica no título e Mecatrônica na descrição).
+- [ ] Currículos: enviar os três resumos (geral, advogado, tecnologia) e o nível de inglês e espanhol; depois,
+      publicar cada versão.
+- [ ] Currículos: confirmar as divergências entre os PDFs e "Quem sou" (Uniban ou Anhanguera; engenharia
+      1990 ou 1988 a 1992, Mecânica ou Mecatrônica; advocacia desde 2019 ou 2020; paralegal de 2011 a 2021 ou
+      de 2012 a 2019) e se a lista de empresas atendidas fica.
