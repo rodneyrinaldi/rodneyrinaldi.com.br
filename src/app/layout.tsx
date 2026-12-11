@@ -1,7 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Footer } from "@/components/layout/Footer";
-import { Header } from "@/components/layout/Header";
 import { Reveal } from "@/components/layout/Reveal";
 import { personJsonLd } from "@/lib/seo";
 import { author, site, SITE_URL } from "@/lib/site";
@@ -32,6 +30,9 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+// Header and footer live in each route group: (site) for the home and its pages, (novidades) for the
+// standalone landing pages (docs/novidades.md).
+
 // Marks that JavaScript runs, before the first paint, so motion-only states never hide text without it.
 const jsFlag = `document.documentElement.classList.replace("no-js","js")`;
 
@@ -50,9 +51,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <a className="skip-link" href="#conteudo">
           Pular para o conteúdo
         </a>
-        <Header />
-        <main id="conteudo">{children}</main>
-        <Footer />
+        {children}
         <Reveal />
       </body>
     </html>
