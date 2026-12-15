@@ -1,6 +1,7 @@
 import { defineConfig, devices } from "@playwright/test";
 
-const PORT = 3100;
+// Set E2E_PORT when another local project already uses 3100.
+const PORT = Number(process.env.E2E_PORT ?? 3100);
 
 // End-to-end tests run against the production build (`next start`), in the Chrome installed on the
 // machine, so no browser download is needed.
