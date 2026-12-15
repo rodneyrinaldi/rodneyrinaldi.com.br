@@ -27,6 +27,7 @@ export const domains = {
   social: "https://responsavel.social.br",
   game: "https://jogue.responsavel.social.br",
   herdei: "https://herdei.adv.br",
+  patinhas: "https://patinhas.adv.br",
   enviar: "https://enviar.app.br",
   pesquisar: "https://pesquisar.app.br",
 } as const;
@@ -55,6 +56,7 @@ export const footerAddresses = [
   domains.social,
   domains.game,
   domains.herdei,
+  domains.patinhas,
   domains.enviar,
   domains.pesquisar,
 ];

@@ -1,6 +1,6 @@
 # Requisitos
 
-Atualizado em 11/12/2026. Toda mudança de comportamento do site atualiza este arquivo.
+Atualizado em 14/12/2026. Toda mudança de comportamento do site atualiza este arquivo.
 
 ## O que é
 
@@ -26,7 +26,7 @@ que procuram tecnologia feita por quem conhece o direito.
 4. **Dicionário:** oito pares de termos do direito e da IA.
 5. **Dois ofícios:** advocacia e desenvolvimento (IA, agentes, RAG), e a soma "adv + dev = responsavel.social.br".
 6. **Para o direito:** públicos e seis vantagens.
-7. **Projetos:** enviar.app.br, pesquisar.app.br, herdei.adv.br, responsavel.social.br,
+7. **Projetos:** enviar.app.br, pesquisar.app.br, herdei.adv.br, patinhas.adv.br, responsavel.social.br,
    jogue.responsavel.social.br, rodneyrinaldi.adv.br e rodneyrinaldi.dev.br.
 8. **O case:** "Seus direitos em quadrinhos" (Responsável Social): desafio, solução, resultado, os dois sites
    e por que é a junção.

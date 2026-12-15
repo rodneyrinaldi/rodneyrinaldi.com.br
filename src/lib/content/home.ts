@@ -319,6 +319,14 @@ export const projects = {
       text: "Um assunto jurídico difícil explicado para quem não é do direito, com guia de dúvidas e um simulador.",
     },
     {
+      name: "patinhas.adv.br",
+      href: domains.patinhas,
+      icon: "paw",
+      tone: "blue",
+      tags: ["direito", "pets", "plano de convivência"],
+      text: "A vida com um pet, fase por fase, e o que a lei diz em cada uma. Para tutores, com um plano de convivência para combinar e imprimir.",
+    },
+    {
       name: "responsavel.social.br",
       href: domains.social,
       icon: "comic",
