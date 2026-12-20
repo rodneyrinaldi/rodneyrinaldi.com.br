@@ -38,3 +38,13 @@ Decisão registrada não se reabre sem o autor pedir. Mudança de comportamento 
   celular antes de seguir.
 - Commit e push só quando o autor pedir. Commits pequenos, por assunto.
 - No Windows, `next start` pode deixar o processo vivo na porta: pare pelo PID.
+
+## Supabase (D-026)
+
+- Schema `rodneyrinaldi`, num banco compartilhado com outros projetos do autor. Módulo `src/lib/supabase.ts`, só no
+  servidor; variáveis `SUPABASE_URL`, `SUPABASE_SECRET_KEY` e `SUPABASE_SCHEMA`. Teste real, só leitura:
+  `npm run supabase:check`.
+- Todo uso do Supabase passa por esse módulo e fica só nesse schema.
+- Tabela nova vem em migração própria (`supabase/migracoes/`), que o autor roda no SQL Editor: RLS ativado, sem
+  acesso para `anon` e `authenticated`, e `service_role` só com as operações necessárias.
+- Nunca alterar outros schemas nem usar `drop` sem autorização do autor. Nunca mostrar a chave.
