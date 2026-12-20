@@ -17,3 +17,6 @@ Ajustes a fazer no código, riscados conforme forem resolvidos.
 - [ ] Currículos: confirmar as divergências entre os PDFs e "Quem sou" (Uniban ou Anhanguera; engenharia
       1990 ou 1988 a 1992, Mecânica ou Mecatrônica; advocacia desde 2019 ou 2020; paralegal de 2011 a 2021 ou
       de 2012 a 2019) e se a lista de empresas atendidas fica.
+- [x] Supabase: schema criado e liberado, `002_acessos.sql` rodado, conexão local testada e variáveis cadastradas na
+      Vercel (20/12/2026).
+- [ ] Supabase: trocar a chave secreta em todos os projetos que a usam e só depois apagar a antiga.

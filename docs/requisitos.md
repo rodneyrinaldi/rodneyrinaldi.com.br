@@ -1,6 +1,6 @@
 # Requisitos
 
-Atualizado em 14/12/2026. Toda mudança de comportamento do site atualiza este arquivo.
+Atualizado em 20/12/2026. Toda mudança de comportamento do site atualiza este arquivo.
 
 ## O que é
 
@@ -36,7 +36,11 @@ que procuram tecnologia feita por quem conhece o direito.
 10. **Contato:** uma porta para cada assunto (.adv e .dev) e canais (palestras, GitHub; LinkedIn e e-mail
     quando informados).
 
-Outras páginas: `/privacidade` (política em linguagem simples) e a página 404.
+Outras páginas: `/privacidade` (política em linguagem simples), `/status` (totais de acesso) e a página 404.
+
+A 404 é fixa e igual para qualquer endereço errado (D-028): explica, leva de volta e alerta sobre links recebidos em
+nome do autor. Nunca mostra, guarda nem envia o endereço digitado; responde com status 404, cabeçalhos de segurança,
+noindex e sem endereço canônico; não cita páginas sem link, como os currículos e a `/status`.
 
 ## Novidades (landing pages)
 
@@ -73,7 +77,17 @@ OFL e servidas pelo próprio domínio. Rodapé azul-marinho escuro e sóbrio.
 
 ## Fora do escopo
 
-Blog, CMS, formulário, banco de dados, contagem de acessos, área logada.
+Blog, CMS, formulário, área logada.
+
+## Contagem de acessos (D-027)
+
+Anônima, no Supabase do autor (D-026): data e hora, página aberta ou parte da home alcançada, celular ou
+computador e domínio de origem. Sem IP, cookie ou identificador. Robôs, desenvolvimento, builds locais e prévias
+não contam. As landing pages não contam, para a `/status` não revelar os endereços.
+
+`/status` mostra só os totais: aberta a quem tem o endereço, sem link, fora do sitemap e com noindex. Um painel do
+autor lê esse HTML, então as classes `status_*` são um contrato e não mudam. Sem banco ou com erro, a página
+responde 200 com um aviso.
 
 ## Qualidade
 
