@@ -24,5 +24,7 @@ export default defineConfig({
     url: `http://localhost:${PORT}`,
     reuseExistingServer: !process.env.CI,
     timeout: 60_000,
+    // the tests never touch the real database, even with a filled .env.local
+    env: { SUPABASE_URL: "", SUPABASE_SECRET_KEY: "", SUPABASE_SCHEMA: "" },
   },
 });

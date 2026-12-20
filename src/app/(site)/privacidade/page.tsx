@@ -5,7 +5,8 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "Política de privacidade",
-  description: "O que este site coleta: nada. Sem rastreadores, sem cookies, sem formulários.",
+  description:
+    "Este site só conta acessos, sem identificar ninguém. Sem rastreadores, sem cookies, sem formulários.",
   alternates: { canonical: "/privacidade" },
 };
 
@@ -15,7 +16,7 @@ export default function Privacy() {
     <article className={`wrap ${styles.page}`}>
       <Eyebrow>Privacidade</Eyebrow>
       <h1 className="h2">Política de privacidade</h1>
-      <p className="lead">Em poucas palavras: este site não coleta dados sobre você.</p>
+      <p className="lead">Em poucas palavras: este site conta acessos, sem identificar você.</p>
 
       <h2>O que não existe aqui</h2>
       <ul>
@@ -24,6 +25,17 @@ export default function Privacy() {
         <li>Nenhum formulário, cadastro ou login.</li>
         <li>Fontes e ícones servidos pelo próprio site, sem chamadas a outros serviços.</li>
       </ul>
+
+      <h2>A contagem de acessos</h2>
+      <p>
+        Para saber quantas vezes o site é aberto, eu guardo, a cada acesso: a data e a hora, a página aberta e
+        as partes da página inicial que apareceram na tela, se foi no celular ou no computador, e o site de
+        onde veio a visita (só o domínio, como google.com).
+      </p>
+      <p>
+        Não guardo endereço de rede, cookie, nome ou qualquer código que ligue um acesso a uma pessoa ou a
+        outro acesso. Uso esses números só como totais.
+      </p>
 
       <h2>As demonstrações</h2>
       <p>
@@ -50,7 +62,7 @@ export default function Privacy() {
         {author.name}, {author.oab}. Para falar sobre privacidade, use os canais da seção de contato.
       </p>
 
-      <p className={styles.updated}>Atualizada em 9 de dezembro de 2026.</p>
+      <p className={styles.updated}>Atualizada em 20 de dezembro de 2026.</p>
     </article>
   );
 }

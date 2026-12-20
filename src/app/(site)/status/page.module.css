@@ -1,0 +1,106 @@
+/* Usage numbers. The status_* classes are literal (the author's panel reads them), hence :global here. */
+.page {
+  max-width: 860px;
+  padding-top: calc(var(--header) + 64px);
+  padding-bottom: 96px;
+}
+
+.page h1 {
+  font: 700 clamp(34px, 5vw, 52px) / 1.05 var(--sans);
+  letter-spacing: -0.035em;
+}
+
+.page h2 {
+  margin: 48px 0 16px;
+  font: 700 22px/1.3 var(--sans);
+  letter-spacing: -0.02em;
+}
+
+.page :global(.status_note) {
+  margin-top: 14px;
+  color: var(--ink-2);
+}
+
+.page :global(.status_cards) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.page :global(.status_cards) > div {
+  display: grid;
+  gap: 4px;
+  padding: 20px;
+  border-radius: var(--r);
+  background: var(--blue-soft);
+  color: var(--blue-on);
+}
+
+.page :global(.status_cards) b {
+  font: 700 32px/1.1 var(--sans);
+  letter-spacing: -0.03em;
+}
+
+.page :global(.status_cards) span {
+  font-size: 14px;
+}
+
+.page :global(.status_rows) {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page :global(.status_rows) li {
+  display: grid;
+  grid-template-columns: minmax(0, 14em) 1fr 4em 11em;
+  align-items: center;
+  gap: 14px;
+  font-size: 15px;
+}
+
+.page :global(.status_label) {
+  overflow-wrap: anywhere;
+}
+
+.page :global(.status_bar) {
+  height: 8px;
+  border-radius: var(--pill);
+  background: linear-gradient(var(--blue), var(--blue)) left / calc(var(--share) * 100%) 100% no-repeat
+    var(--surface-2);
+}
+
+.page :global(.status_value) {
+  font-weight: 700;
+  text-align: right;
+}
+
+.page :global(.status_detail) {
+  font-size: 14px;
+  color: var(--ink-3);
+}
+
+.page :global(.status_plain) {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  color: var(--ink-2);
+}
+
+@media (max-width: 760px) {
+  .page :global(.status_rows) li {
+    grid-template-columns: 1fr auto;
+    gap: 4px 14px;
+  }
+
+  .page :global(.status_bar) {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+
+  .page :global(.status_detail) {
+    grid-column: 1 / -1;
+  }
+}
