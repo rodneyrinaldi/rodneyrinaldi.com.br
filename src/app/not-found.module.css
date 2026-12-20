@@ -1,0 +1,130 @@
+/* 404: the message in the lawyer's voice beside a small editor, and a word of caution about links. */
+.page {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 48px;
+  padding-top: calc(var(--header) + 72px);
+  padding-bottom: 96px;
+}
+
+/* the blue words stay together when the title breaks */
+.page h1 span {
+  white-space: nowrap;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.home,
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border: 1px solid var(--rule);
+  border-radius: var(--pill);
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition: background var(--t-fast) var(--ease);
+}
+
+.link:hover {
+  background: var(--surface-2);
+}
+
+.home {
+  border-color: var(--blue-ink);
+  background: var(--blue-ink);
+  color: var(--white);
+}
+
+.home:hover {
+  background: var(--blue-on);
+}
+
+.editor {
+  overflow: hidden;
+  border-radius: var(--r);
+  background: var(--night);
+  color: var(--night-text);
+  box-shadow: var(--elev-2);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--night-3);
+  font: 500 13px var(--code);
+  color: var(--night-muted);
+}
+
+.dots {
+  display: flex;
+  gap: 7px;
+}
+
+.dots i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+.dots i:nth-child(2) {
+  background: var(--yellow);
+}
+
+.dots i:nth-child(3) {
+  background: var(--green);
+}
+
+.code {
+  display: grid;
+  margin: 0;
+  padding: 22px;
+  overflow: hidden;
+  font: 400 clamp(13px, 1.3vw, 16px) / 1.8 var(--code);
+}
+
+.safety {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 16px;
+  padding: 22px 24px;
+  border-radius: var(--r-xl);
+  background: var(--blue-soft);
+  color: var(--blue-on);
+}
+
+.safety svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+.safety h2 {
+  margin: 0 0 4px;
+  font: 700 17px/1.4 var(--sans);
+}
+
+.safety p {
+  max-width: 72ch;
+  font-size: 15.5px;
+  color: var(--blue-text);
+}
+
+@media (max-width: 860px) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    padding-top: calc(var(--header) + 40px);
+    padding-bottom: 64px;
+  }
+}

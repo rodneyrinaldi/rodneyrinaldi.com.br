@@ -4,6 +4,7 @@ import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { describe, it } from "node:test";
 import * as home from "../../src/lib/content/home.ts";
+import { notFound } from "../../src/lib/content/not-found.ts";
 import { plain } from "../../src/lib/code.ts";
 import { author, nav } from "../../src/lib/site.ts";
 
@@ -21,7 +22,7 @@ function files(dir: string): string[] {
   });
 }
 
-const texts = strings(home).map(plain);
+const texts = strings([home, notFound]).map(plain);
 const sources = files("src").map((p) => ({ p, text: readFileSync(p, "utf8") }));
 
 describe("voice", () => {
